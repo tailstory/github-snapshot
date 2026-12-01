@@ -15,18 +15,18 @@
     "types": "wrangler types"
   },
   "dependencies": {
-    "@cloudflare/puppeteer": "^2.0.0",
+    "@cloudflare/puppeteer": "^2.0.1",
     "@octokit/graphql": "^9.0.5",
-    "marked": "^18.2.0",
+    "marked": "^18.3.0",
     "mustache": "^4.2.0",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.7",
+    "@biomejs/biome": "2.6.8",
     "@types/mustache": "^4.2.6",
     "@types/node": "^26.6.6",
     "typescript": "^7.0.2",
-    "wrangler": "^4.160.1"
+    "wrangler": "^4.167.0"
   },
   "engines": {
     "node": ">=24.12.0"
